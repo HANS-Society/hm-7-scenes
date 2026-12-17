@@ -22,8 +22,8 @@ done by different members.
 - **Cut at 60.20 seconds**, from the builder's finished list to the tester's desk across the screen. The list is passed
   across the cut, from the first desk to the second.
 - **Cut at 63.80 seconds**, from Mateo watching the preview to a close view of the two test phones as the taps begin.
-- **Cut at 68.20 seconds**, from the second tap on the cups to a wider view in which the test sheet returns to the
-  second desk.
+- **Cut at 68.20 seconds**, from the two matching results, “Ice · Ben” above “Cups · Liv” on both phones, to a
+  wider view of the second desk, where the results fold into a test sheet that returns to the tester.
 - **Ends at 70.00 seconds.** Outgoing picture: the test sheet, with the two phone results and the striped cup on it,
   arriving back on the tester's desk beside his rust-sleeved hand. Scene 07 opens on that sheet as “Test accepted”
   appears.
