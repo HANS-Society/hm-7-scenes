@@ -16,7 +16,7 @@ The scene also plants the thread of the film: a little cup icon with two crooked
 slipping uphill. Later scenes keep coming back to it, so the viewer needs to notice it here.
 
 - **Starts at 0.00 seconds.** First frame: the open freezer, cold blue-white light over cut-paper frost, Liv's hand in
-  a mustard-yellow knitted cuff gripping a wet bag of ice already lifted halfway out. Her phone already shows
+  a mustard-yellow knitted cuff gripping a wet bag of ice halfway out. Her phone already shows
   “Ice · Ben” beside the bag. She can see that somebody else has the ice covered.
 - **Cut at 2.40 seconds**, from the hand on the ice to her phone in her other hand. The bag stays at the edge of both
   pictures so the cut reads as one moment.
@@ -102,8 +102,8 @@ read at about four syllables a second, with a short breath between sentences.
 - **3.70–6.40 seconds** — “One look, and she’s bringing cups instead.”
 - **6.40–8.00 seconds** — No narration.
 
-Caption breaks: in portrait, the second caption breaks after “One look,” so each line holds one breath. In landscape,
-each sentence sits on one line.
+In portrait, break the first caption after “bought” and the second after “One look,”. In landscape, each sentence
+sits on one line.
 
 ### Sound
 
@@ -125,7 +125,8 @@ freezer clunk can be heard.
 
 - “A fictional example”, small, in the top corner, from 0.00 to 8.00 seconds: top left in both compositions, clear of
   the phone and of the caption band.
-- The list copy: “Ice · Ben”, “I’ll bring cups”, then “Cups · Liv”.
+- “Ice · Ben” from 0.00 seconds. Reveal “I’ll bring cups” at 1.60 seconds and replace it with “Cups · Liv” at
+  4.20 seconds. Hold both names until the push at 6.80 seconds.
 - Nothing else carries lettering: the freezer, the ice bag and the paper cups stay plain.
 
 ### For the author

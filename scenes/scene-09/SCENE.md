@@ -86,13 +86,13 @@ from a natural read; the narrator says it plainly and kindly, with no hurry.
 Caption placement:
 
 - **Portrait:** “If the app earns net revenue,” appears in the upper band above the picture at 88.80 seconds and holds
-  there. “every eligible contributor gets a share in HANS.” appears in the lower band at 90.90 seconds, as it is spoken.
-  Both halves hold until 96.00 seconds.
+  there. At 90.90 seconds set “every eligible contributor” over “gets a share in HANS.” in the lower band.
+  Keep both faces and the divider between the two caption bands. Both clauses hold until 96.00 seconds.
 - **Landscape:** the whole caption sits in the lower band as a two-line block, broken at the comma. The first line
   appears at 88.80 seconds and the second at 90.90 seconds; both hold until 96.00 seconds.
 
-The caption stays up for over seven seconds in all, so the conditional wording can be read in full on mute. Do not
-shorten or paraphrase it.
+The condition stays up for 7.20 seconds. Viewers have 5.10 seconds to read both clauses together, including
+1.20 seconds after the voice ends. Clear both at 96.00 seconds for the final second on the matched cup.
 
 ### Sound
 
@@ -111,7 +111,7 @@ shorten or paraphrase it.
 - The caption, as above.
 - On the two phones, only the striped cup icon and unlettered list rows. The storyline gives no visible copy for
   this scene beyond the caption, so the phones carry no words.
-- Nothing on screen shows an amount, a percentage or a currency.
+- “HANS” appears in the caption. Keep amounts, percentages and coin artwork off the desks and phones.
 
 ### For the author
 

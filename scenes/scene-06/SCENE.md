@@ -35,9 +35,9 @@ done by different members.
 - **Framing:** a wide view of two cut-paper desks under one heading, “Factory”, that spans both. The first desk carries
   the label “Build”. The second desk is visible but dim.
 - **Camera:** locked off on the wide view, then a slow push towards the first desk.
-- **Action:** the builder, seen as a lilac-sleeved hand, and her pearl cursor assemble the list from paper pieces: the
-  rows for ice and cups slot into a phone frame, and the striped cup clicks into place beside the cups row with its
-  crooked lower stroke intact. The list works: a test tap on the frame lights a row.
+- **Action:** the two plan examples finish sliding onto the desks at 56.20 seconds. Set them aside as references.
+  The builder's lilac-sleeved hand and her pearl cursor slot fresh, unclaimed rows into a phone frame. The striped
+  cup clicks into place with its crooked lower stroke intact. A tap lights the frame without claiming an item.
 - **Where to look:** the striped cup clicking into place, because it is the same drawing from the napkin, now part of a
   real app.
 - **Portrait:** “Factory” in the upper fifth. The first desk fills the upper half and the second desk waits below it,
@@ -53,8 +53,8 @@ done by different members.
   he watches a small preview of the same desk.
 - **Camera:** in portrait, a downward move from the first desk to the second; in landscape, a pan from left to right
   that follows the list as it passes between desks.
-- **Action:** the tester opens “Test” at 60.40 seconds and his agent lays out two test phones side by side, each with the
-  list on it. The agent's cursor hovers over “Ice” on both. Mateo leans in to his preview.
+- **Action:** the tester opens “Test” at 60.40 seconds. His agent lays out two phones with the same fresh list,
+  stacked in portrait and side by side in landscape. The cursor hovers over “Ice” on both. Mateo leans in.
 - **Where to look:** the two test phones, because the double tap from Scene 04 is about to be tried again, then Mateo,
   because he is watching for Ben's name.
 - **Portrait:** the second desk fills the middle of the frame; Mateo's sleeve and phone sit in the lower right corner,
@@ -66,8 +66,8 @@ done by different members.
 
 - **Framing:** close-up of the two test phones' lists.
 - **Camera:** locked off, so the two results can be compared.
-- **Action:** at 64.00 seconds the test agent taps “Ice” on the first phone and at 64.15 seconds on the second, the same
-  spacing as Scene 04. At 64.40 seconds both screens settle on “Ice · Ben”. At 66.30 seconds the cursor taps
+- **Action:** at 64.00 seconds the test agent taps “Ice” for Ben on the first phone (top or left) and at 64.15
+  seconds for Liv on the second (bottom or right). At 64.40 seconds both show “Ice · Ben”. At 66.30 seconds it taps
   “I’ll bring cups” on the second phone. At 66.50 seconds both phones show “Cups · Liv” below “Ice · Ben”.
 - **Where to look:** the two “Ice · Ben” rows settling together, because this is the fix holding, then the “Cups · Liv”
   rows arriving below, because the result is the same one Liv saw at the freezer.
@@ -109,7 +109,8 @@ seconds so the eye goes to the taps.
 
 ### Sound
 
-- **56.00–60.00 seconds:** paper pieces sliding and clicking together, and the pearl shimmer of the builder's agent.
+- **56.00–60.00 seconds:** the slides from Scene 05 settle at 56.20 seconds. Paper pieces click together under
+  the pearl shimmer of the builder's agent.
 - **59.40 seconds:** a small click as the striped cup slots into place.
 - **60.20 seconds:** a paper slide as the list passes to the second desk.
 - **64.00 and 64.15 seconds:** the two clicks from Scene 04, the same sound at the same spacing.
@@ -131,7 +132,8 @@ seconds so the eye goes to the taps.
 - “Factory”, from 56.00 to 63.80 seconds.
 - “Build”, on the first desk, from 56.00 to 63.80 seconds.
 - “Test”, on the second desk, from 60.40 to 63.80 seconds and again from 68.20 to 70.00 seconds.
-- On the test phones: “Ice” and “I’ll bring cups” before the taps, then “Ice · Ben” and “Cups · Liv”.
+- The two plan examples carry “Ice · Ben” and “Cups” into Shot 1. On the fresh test phones show “Ice” and
+  “I’ll bring cups” before the taps, then “Ice · Ben” and “Cups · Liv”. Keep those results on the test sheet.
 - The desks, the sheet and Mateo's preview carry no other lettering.
 
 ### For the author

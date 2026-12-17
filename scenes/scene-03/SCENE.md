@@ -30,15 +30,15 @@ and turns a private doodle into a shared post.
 
 ### Shot 1 · 21.00–25.00 seconds · Into the chat
 
-- **Framing:** medium close-up on a cut-paper chat panel on Mateo's screen. The pearl cursor of the agent sits in the
-  panel. Mateo's hand, rolled green sleeve, holds the napkin at the edge of frame.
-- **Camera:** locked off, with a small follow as the napkin travels.
-- **Action:** from 21.20 seconds Mateo slides the napkin into the chat, where it lands flat as a cut-paper card with
-  its torn edge showing. At 22.60 seconds his question appears as a chat bubble: “A list we can all tick?”. The pearl
-  cursor brightens softly in answer.
+- **Framing:** hold the napkin and pearl cursor exactly where Scene 02 left them. As the navy field clears, a
+  cut-paper chat panel opens behind the drawing. Mateo's rolled green sleeve stays in view.
+- **Camera:** follow the napkin into the chat, then hold still.
+- **Action:** from 21.20 seconds Mateo slides the napkin and its cursor together into the chat. The torn edge
+  stays visible. At 22.60 seconds his question appears in a bubble, “A list we can all tick?” The pearl cursor
+  brightens softly in answer.
 - **Where to look:** the napkin entering the chat, then the question, because the question is the whole brief.
-- **Portrait:** the chat panel fills the middle of the frame; the napkin rises into it from below the caption band, and
-  the bubble sits above the napkin.
+- **Portrait:** the napkin rises a little from the middle third into the panel. Keep it above the caption band,
+  with the bubble above the napkin.
 - **Landscape:** the conversation sits on the left half of the frame, with the right half kept clear in warm paper for
   the Dream Room the sketch will move into.
 - **Transition:** cut on the cursor's brightening to the close view of the sketch.
@@ -73,8 +73,8 @@ and turns a private doodle into a shared post.
 
 ### Shot 4 · 29.80–31.00 seconds · Someone else reaches in
 
-- **Framing:** close-up of the posted card in the Dream Room: the two empty boxes, “Ice” and “Cups” and the striped
-  cup.
+- **Framing:** close-up of the posted card in the Dream Room. Its border frames the two empty boxes, “Ice”, “Cups”
+  and the striped cup. This border is the first phone outline in Scene 04.
 - **Camera:** locked off.
 - **Action:** two light pencil strokes re-trace the edges of the boxes at 29.80 and 30.10 seconds, and their sound turns
   into the first notes of a plucked rhythm. At 30.30 seconds a second hand, in a coral sleeve and holding a pencil,
@@ -96,12 +96,14 @@ run from the start of the film and come from a natural read.
 - **27.20–29.60 seconds** — “He posts it in the Hivemind’s Dream Room.”
 - **29.60–31.00 seconds** — No narration.
 
-Caption breaks: the first sentence is a two-line block, broken after “At HANS Society,” in portrait and after “his AI
-agent” in landscape. The second sentence is one line in landscape and breaks after “He posts it” in portrait.
+In portrait, show “At HANS Society,” from 21.50 to 23.20 seconds, then “Mateo and his AI agent” over
+“sketch a picnic list.” from 23.20 to 26.80 seconds. In landscape keep the first sentence together, breaking after
+“his AI agent”. The second sentence is one line in landscape and breaks after “He posts it” in portrait.
+Let it stay through the press on “Post”, clearing at the cut at 29.80 seconds, just after the voice.
 
 ### Sound
 
-- **21.20 seconds:** a soft paper slide as the napkin goes into the chat.
+- **21.20 seconds:** a soft paper slide as the napkin goes into the chat and the held tone from Scene 02 ends.
 - **22.60 seconds:** a gentle pop for the chat bubble.
 - **22.80 seconds:** the same airy pearl shimmer from Scene 02 as the agent responds.
 - **25.40 and 25.90 seconds:** two pencil strokes as the agent draws the boxes.
@@ -118,7 +120,7 @@ agent” in landscape. The second sentence is one line in landscape and breaks a
 
 - “A list we can all tick?”, from 22.60 seconds until the cut at 25.00 seconds.
 - “Ice” and “Cups”, from 25.40 seconds to the end of the scene.
-- “Hivemind”, “Dream Room” and “Post”, from 27.60 seconds to the end of the scene.
+- “Hivemind”, “Dream Room” and “Post” from 27.60 seconds until the cut in to the posted card at 29.80 seconds.
 - Nothing else in the chat or the room carries lettering: no names, counts or timestamps.
 
 ### For the author

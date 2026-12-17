@@ -132,9 +132,10 @@ separate caption block appears in the lower fifth from 108.00 seconds.
 - **108.60–109.30 seconds** — “Build it.”
 - **110.00–110.80 seconds** — “Launch it.”
 - **111.50–113.40 seconds** — “All with HANS Society.”
-- **113.40–116.00 seconds** — No narration. The final two seconds, 114.00 to 116.00, stay clear of speech.
+- **113.40–116.00 seconds** — No narration.
 
 The narrator gives “Build it.” and “Launch it.” a beat each and lets “All with HANS Society.” land with the music.
+Keep the final two seconds, 114.00 to 116.00, clear of speech.
 
 ### End frame words
 

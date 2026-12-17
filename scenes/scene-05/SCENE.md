@@ -23,8 +23,8 @@ has checked that Rosa's fix is in it. On mute, the eye follows the same name fro
 - **Cut at 50.90 seconds**, from Mateo's press on “Approve” to the page turning to “Community vote”. The press and the
   turn are one continuous motion.
 - **Cut at 54.80 seconds**, from “Vote passed” to the screens sliding off the page.
-- **Ends at 56.00 seconds.** Outgoing picture: the pair of screens sliding apart into two empty workspaces, one on each
-  side. Scene 06 opens on “Factory” spanning the same two desks.
+- **Ends at 56.00 seconds.** Outgoing picture: the screens are still sliding towards two desks, one above the other
+  in portrait and side by side in landscape. Scene 06 completes the slide under “Factory”.
 
 ## Shots
 
@@ -32,17 +32,15 @@ has checked that Rosa's fix is in it. On mute, the eye follows the same name fro
 
 - **Framing:** a medium view of a cut-paper page with the headings “Hivemind” and “Plan” at the top.
 - **Camera:** locked off, then a small push towards the centre of the page as the rule appears.
-- **Action:** several plain cut-paper hands and three or four soft pearl cursors write the specification as lines of
-  navy pencil. The lines are drawn as unreadable strokes, not words. At 44.60 seconds the two “Ice · Ben” screens from
-  Scene 04 drop into the centre of the page. At 45.80 seconds a hand writes the rule “One item, one name” above them,
-  and two cursors nudge the screens into place beneath it.
-- **Where to look:** the two screens landing at the centre, then the rule above them, because Rosa's fix has become the
-  plan's main rule.
+- **Action:** hold both copies of “Ice · Ben” in their positions from Scene 04. The plan page slides under them
+  and settles at 44.60 seconds. Plain paper hands and pearl cursors draw pencil strokes around the pair. At 45.80
+  seconds a hand writes “One item, one name” above them. Leave the other strokes unlettered.
+- **Where to look:** the same two names, then the rule over them. Rosa's fix has become the centre of the plan.
 - **Portrait:** “Hivemind” and “Plan” in the upper fifth, the rule beneath them, and the two screens stacked one above
   the other in the middle, with the two “Ice · Ben” rows close together.
 - **Landscape:** “Hivemind” and “Plan” top left, the rule centred, and the two screens side by side beneath it, as in
   Scene 04.
-- **Transition:** cut on the screens settling.
+- **Transition:** cut in on the two names as the writing stops.
 
 ### Shot 2 · 47.40–50.90 seconds · Mateo checks both screens
 
@@ -78,14 +76,12 @@ has checked that Rosa's fix is in it. On mute, the eye follows the same name fro
 
 - **Framing:** a wider view of the page with an empty workspace beyond each edge.
 - **Camera:** a small pull back to let the screens leave the page.
-- **Action:** the paired screens slide apart off the page, one into a workspace on each side, at 55.00 seconds. The
-  page with “Vote passed” stays behind.
+- **Action:** at 55.00 seconds the paired screens start sliding off the page towards the two desks. Hold the
+  “Vote passed” stamp in the gap, legible until the cut at 56.00 seconds.
 - **Where to look:** the two screens travelling apart, because each is going to a different person's desk.
-- **Portrait:** the screens slide up and down out of frame towards the two workspaces, the upper one to the top and the
-  lower one to the bottom.
-- **Landscape:** the screens slide left and right out of frame, the left one to the left desk and the right one to the
-  right desk.
-- **Transition:** cut on the screens leaving frame into Scene 06.
+- **Portrait:** the upper screen slides up and the lower one down, clear of the lower fifth.
+- **Landscape:** the left screen slides towards the left desk and the right one towards the right desk.
+- **Transition:** cut partway through the slide. Keep both screens in view into Scene 06.
 
 ## Sound and text
 
@@ -107,13 +103,13 @@ after “both screens” in portrait and sits on one line in landscape. The thir
 
 - **43.20–47.00 seconds:** soft pencil scratches and the airy pearl shimmer, quieter than in Scene 02, as several
   agents work at once.
-- **44.60 seconds:** a light paper drop as the two screens land on the page.
+- **44.60 seconds:** a light paper drop as the page settles beneath the two screens.
 - **47.60–49.80 seconds:** a fine pencil line drawn across the page as Mateo traces from name to name.
 - **50.60 seconds:** a firm paper press for “Approve”.
 - **50.90 seconds:** a page turn.
 - **51.40–53.80 seconds:** soft paper rustles as the hands arrive, one after another.
 - **54.20 seconds:** “Vote passed” lands with a single chord.
-- **55.00 seconds:** two paper slides, one to each side, as the screens leave.
+- **55.00–56.20 seconds:** two paper slides carry across the cut into the sounds of assembly in Scene 06.
 
 ### Music
 

@@ -12,8 +12,8 @@ passing. “Reward approved” lands with a soft thump, and one official UBAI co
 then moves out of frame with the coin still on it, and the striped cup is left behind on its own, ready to become the
 app's icon in Scene 08.
 
-This scene makes the reward concrete without promising more than the storyline signs off: it is the tester, for the
-accepted test, who earns UBAI. The coin is tied to the sheet, so the reward reads as payment for that piece of work.
+The tester earns UBAI for the accepted test. The coin stays on his sheet so viewers can see exactly which work
+earned the reward. The stamp records approval. The film shows no transfer or amount.
 
 - **Starts at 70.00 seconds.** Incoming picture: the test sheet, with the two phone results and the striped cup in its
   corner, coming to rest beside the tester's rust-sleeved hand, from the end of Scene 06.
@@ -47,7 +47,7 @@ accepted test, who earns UBAI. The coin is tied to the sheet, so the reward read
   striped cup stays in the corner. At 72.80 seconds “Reward approved” lands like a stamp with a soft thump. At 73.10
   seconds one official UBAI coin rolls a short way and settles on the sheet, with the word “UBAI” beside it.
 - **Brand:** use the official UBAI coin artwork, unaltered, and only here. Show a single coin, not a pile.
-- **Where to look:** the stamp, then the coin, because together they say the accepted work has been paid.
+- **Where to look:** the stamp, then the coin. The reward for the accepted test has been approved.
 - **Portrait:** place the coin below the approval: “Reward approved” in the upper part of the sheet and the coin with
   “UBAI” centred beneath it, clear of the caption band.
 - **Landscape:** keep the sheet and coin together beside the tester's hand: “Reward approved” across the sheet and the
@@ -99,10 +99,11 @@ sheet leaves frame, so it can be read on mute.
 
 ### On-screen words
 
+- “Ice · Ben” and “Cups · Liv” carry over on the two results from Scene 06 until the page turns at 72.20 seconds.
 - “Test accepted”, from 70.20 to 72.20 seconds, while the page is on top.
 - “Reward approved”, from 72.80 to 76.80 seconds.
 - “UBAI”, beside the official UBAI coin, from 73.10 seconds until the sheet leaves frame.
-- No amount, name or date appears on the sheet or the coin.
+- Add no amount, payee name or date to the approval or coin.
 
 ### For the author
 

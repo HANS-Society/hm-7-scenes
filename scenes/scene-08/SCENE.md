@@ -6,7 +6,7 @@ the complete visible copy for this scene. “I’ll Bring” is a fictional app 
 
 ## What happens
 
-The app goes public and gets its name. The striped cup left behind in Scene 07 becomes the app's icon above “Launch”
+The community names the app before it goes live. The cup left behind in Scene 07 becomes the icon above “Launch”
 and “Naming contest”. Members slide in their suggestions, “Picnic List” and “I’ll Bring”. The community's choice,
 “I’ll Bring”, settles under the icon while Mateo watches, gets a beat on its own, and then “Live” lights up. The
 plucked tune opens into a fuller chord, and the icon moves onto a clean navy field.
@@ -20,7 +20,7 @@ same cup on Liv's phone.
 - **Cut at 79.00 seconds**, from the icon settling above “Launch” and “Naming contest” to a slightly wider view with
   room for the entries. The icon keeps its position across the cut.
 - **Cut at 83.40 seconds**, from the winning entry settling to a view that includes Mateo watching it.
-- **Cut at 86.00 seconds**, from “Live” lighting up to the icon alone, travelling onto navy.
+- **Cut at 86.00 seconds**, from Mateo watching “Live” to a closer view of the icon. The last words clear at 86.20.
 - **Ends at 88.00 seconds.** Outgoing picture: the finished striped cup icon, alone and centred on a clean navy field.
   Scene 09 opens by pulling back from this cup to the two Factory desks.
 
@@ -59,8 +59,8 @@ same cup on Liv's phone.
 - **Framing:** the icon with “I’ll Bring” under it, and Mateo at the edge of frame, his face in cut-paper profile and
   his rolled green sleeve visible as he watches.
 - **Camera:** locked off on the icon and name, so the name holds still for its beat.
-- **Action:** the name sits on its own under the icon from 83.40 to 84.40 seconds, with nothing else moving. Mateo
-  smiles slightly. At 85.10 seconds “Live” lights up beneath the name, on the word “live” in the voice.
+- **Action:** crop out both headings at 83.40 seconds. Hold the name alone under the icon until 84.40 seconds.
+  Mateo smiles slightly. At 85.10 seconds “Live” lights up beneath the name, on the word “live” in the voice.
 - **Where to look:** the name, then “Live”, because the app now exists for everyone.
 - **Portrait:** the icon and “I’ll Bring” centred in the middle third, “Live” beneath them, and Mateo's profile at the
   lower left above the caption band.
@@ -70,7 +70,7 @@ same cup on Liv's phone.
 
 ### Shot 4 · 86.00–88.00 seconds · Onto navy
 
-- **Framing:** the icon alone.
+- **Framing:** the icon with its name and “Live” for the first 0.20 seconds, then the icon alone.
 - **Camera:** a gentle push in as the page falls away.
 - **Action:** the Launch page and the words drop away at 86.20 seconds, and the icon travels to the centre of a clean
   navy field, where it rests from 87.20 to 88.00 seconds.
@@ -115,7 +115,7 @@ viewer, and leaves the name its beat before “Now it’s live.”
 
 ### On-screen words
 
-- “Launch” and “Naming contest”, from 77.80 and 78.30 seconds respectively to 86.20 seconds.
+- “Launch” and “Naming contest”, from 77.80 and 78.30 seconds respectively to 83.40 seconds.
 - “Picnic List”, from 79.30 to 82.40 seconds.
 - “I’ll Bring”, from 79.90 to 86.20 seconds.
 - “Live”, from 85.10 to 86.20 seconds.
