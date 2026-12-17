@@ -30,7 +30,7 @@ wanted it, and pairs the first product the viewer meets, Mateo's agent, with the
 
 - **Framing:** extreme close-up, continuing the stripes from the last frame of Scene 01.
 - **Camera:** locked off while the drawing moves. The stripes unspool, the lower stroke first, and the line winds
-  backwards into the tip of a navy pen that pulls back into frame as the ink runs into it.
+  backwards into the tip of a blue pen that pulls back into frame as the ink runs into it.
 - **Action:** the cut paper of the phone screen peels away to show a paper napkin beneath, so the viewer understands
   the icon began as a drawing. The pen squeaks as the line runs back.
 - **Where to look:** the moving line, because it leads the eye to the pen and the earlier picnic.
@@ -58,7 +58,7 @@ wanted it, and pairs the first product the viewer meets, Mateo's agent, with the
 
 ### Shot 3 · 14.80–18.40 seconds · The cup on the napkin
 
-- **Framing:** close-up, top-down, on the napkin. Mateo's hand with the navy pen enters from the side of his rolled
+- **Framing:** close-up, top-down, on the napkin. Mateo's hand with the blue pen enters from the side of his rolled
   green sleeve.
 - **Camera:** locked off, top-down, so the drawing reads clearly.
 - **Action:** Mateo draws a simple cup outline from 15.00 to 16.60 seconds, then adds the two blue stripes from 17.00
@@ -111,7 +111,7 @@ as the second stripe goes down.
 - **8.00–9.40 seconds:** a pen squeak that runs backwards as the stripes unspool.
 - **9.40 seconds:** outdoor air: a light breeze, distant birds and the slow drip of melting ice.
 - **13.60 seconds:** the glass base of the jug knocks gently on the wooden table as Mateo rights it.
-- **15.00–18.20 seconds:** the scratch of the navy pen on napkin paper, one stroke for the cup and two for the
+- **15.00–18.20 seconds:** the scratch of the blue pen on napkin paper, one stroke for the cup and two for the
   stripes.
 - **18.40 seconds:** a soft, airy shimmer as the pearl cursor arrives, the agent's sound wherever it appears.
 - **18.80 seconds:** a low, warm swell under the lockup, with no impact hit; keep it gentle so the voice of the next
