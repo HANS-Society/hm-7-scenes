@@ -39,8 +39,8 @@ Mateo's empty table, then hands the viewer the invitation.
   freezer lid is closed behind, as it was left at 6.20 seconds.
 - **Camera:** in portrait, a short downward follow as the stack lifts and the hand turns to go; in landscape, a short pan
   to the right with the hand.
-- **Action:** from 97.20 seconds her fingers close on the stack, the same grip as in Scene 01, and she lifts it off the
-  shelf at 98.40 seconds.
+- **Action:** start on the first touch from Scene 01, Shot 3. From 97.20 seconds her fingers close on the stack.
+  At 98.40 seconds she lifts it off the shelf.
 - **Where to look:** the stack of cups in her hand, because it is the result of the choice she made at the freezer.
 - **Portrait:** the phone in the upper half, its cup where Scene 09 left it, and the hand and stack below it,
   moving down through the frame.
@@ -111,8 +111,7 @@ Mateo's empty table, then hands the viewer the invitation.
 
 ### Voice and captions
 
-The first voice line is also its exact caption in the lower fifth. Times run from the start of the film and come from
-a natural read.
+Both sentences before the end frame appear verbatim in the lower fifth. Times run from the start of the film.
 
 - **97.00–99.20 seconds** — No narration.
 - **99.20–101.40 seconds** — “This time, Mateo gets to pour.”
@@ -122,7 +121,8 @@ a natural read.
 
 Caption breaks: both lines are single lines in landscape. In portrait, “This time, Mateo gets to pour.” breaks after
 “This time,” and “Liv sends the app to next week’s host.” breaks after “Liv sends the app”. Clear the caption band
-during the pour, 101.40 to 103.40 seconds, so the pour has its own beat.
+during the pour, 101.40 to 103.40 seconds, so the pour has its own beat. Keep the sharing caption up to the cut
+at 106.00 seconds, 0.40 seconds after the voice finishes, to let the viewer read the host selection.
 
 ### Closing voice
 
@@ -148,7 +148,7 @@ the closing voice is read.
 
 ### Sound
 
-- **97.00 seconds:** the shop air and freezer hum from Scene 01 return softly.
+- **97.00 seconds:** continue the shop air and freezer hum already rising under Scene 09.
 - **98.40 seconds:** the papery knock of the cup stack lifting off the shelf.
 - **99.00 seconds:** outdoor air from Scene 02 and the light tap of the stack landing on the wooden table.
 - **99.80 seconds:** a cup sliding across the table.
@@ -159,7 +159,7 @@ the closing voice is read.
 
 ### Music
 
-- **97.00–101.50 seconds:** the plucked tune returns, warm and settled.
+- **97.00–101.50 seconds:** the repeated note from Scene 09 opens back into the warm plucked tune.
 - **101.50–103.00 seconds:** drop the music completely for the pour, so the fizz of lemonade is the only sound.
 - **103.20 seconds:** the plucked tune comes back gently under Liv sharing the app.
 - **108.00 seconds:** the tune moves to a fuller final phrase on the cut to navy, low enough under “Build it.” and
@@ -173,8 +173,7 @@ the closing voice is read.
   the final frame, replacing the original “Build your dreams with HANS.” as the signed storyline records.
 - The credit is “A HANS Society film”. “Built by HANS members” is not used, because HANS has not confirmed it for this
   film.
-- The ending keeps the invitation and the address with the mark, so it is not a brand-only ending. If HANS prefers a
-  brand-only ending, keep just the mark and the credit.
+- Keep the signed invitation and address visible with the mark and credit for the full eight seconds.
 - The film direction asks for “HANS Society” in Unbounded Bold; this plan sets the whole invitation in Unbounded Bold
   so the line reads as one piece. Please confirm, or ask for the invitation in Space Grotesk with only the name in
   Unbounded Bold.

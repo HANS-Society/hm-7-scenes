@@ -16,13 +16,13 @@ The scene also plants the thread of the film: a little cup icon with two crooked
 slipping uphill. Later scenes keep coming back to it, so the viewer needs to notice it here.
 
 - **Starts at 0.00 seconds.** First frame: the open freezer, cold blue-white light over cut-paper frost, Liv's hand in
-  a mustard-yellow knitted cuff gripping a wet bag of ice already lifted halfway out. There is no picture before it;
-  the film starts on the action.
+  a mustard-yellow knitted cuff gripping a wet bag of ice already lifted halfway out. Her phone already shows
+  “Ice · Ben” beside the bag. She can see that somebody else has the ice covered.
 - **Cut at 2.40 seconds**, from the hand on the ice to her phone in her other hand. The bag stays at the edge of both
   pictures so the cut reads as one moment.
 - **Cut at 5.20 seconds**, from her thumb on the cup to her free hand changing course towards a stack of paper cups.
   The bag sliding back into the freezer bridges the cut.
-- **Cut at 6.80 seconds**, from her hand closing on the cups back to the phone screen for the push into the stripes.
+- **Cut at 6.80 seconds**, as her fingertips brush the stack, back to the phone for the push into the stripes.
 - **Ends at 8.00 seconds.** Last frame: the two blue stripes fill the frame edge to edge, the crooked lower stroke
   across the middle. Scene 02 opens on the same stripes as they unspool, so the cut is a match on the stripes.
 
@@ -34,17 +34,14 @@ reads on a small phone with the sound off. "A fictional example" holds in the to
 ### Shot 1 · 0.00–2.40 seconds · The wrong bag
 
 - **Framing:** medium close-up, slightly high, looking down into the open freezer. Liv's right hand and forearm hold
-  the bag of ice; her left hand holds the phone low, at the edge of frame. Her face stays out of frame: the story is in
-  the hands.
-- **Camera:** locked off, with a very slow push of a few per cent so the opening frame is not static.
-- **Action:** the bag is halfway out, frost and drips catching warm daylight from the shop window behind. At 1.60
-  seconds her left hand lifts the phone into the light; she glances at it and her grip on the bag loosens.
+  the bag of ice. Her left hand holds the phone level, with “Ice · Ben” large and clear beside the bag.
+- **Camera:** a slow push towards the hands.
+- **Action:** frost and drips catch the daylight. At 1.60 seconds Liv lifts the phone a little higher to reveal the
+  striped cup and “I’ll bring cups”. Her grip on the bag loosens.
 - **Where to look:** the bag first, because it is the mistake about to happen, then the phone as it rises, because it
   is what stops her.
-- **Portrait:** the open freezer fills the lower part of the frame above the caption band, the bag rising out of it;
-  the phone enters from the bottom left and lifts into the upper third.
-- **Landscape:** the freezer and bag sit on the right half of the frame; the left half is shop shelf and warm light,
-  where the phone will appear.
+- **Portrait:** stack the phone above the bag and open freezer. Leave the top left free for “A fictional example”.
+- **Landscape:** keep the phone in the left third and the wet bag on the right, as in Shot 2.
 - **Transition:** hard cut on the phone lifting into the light.
 
 ### Shot 2 · 2.40–5.20 seconds · One look
@@ -52,8 +49,8 @@ reads on a small phone with the sound off. "A fictional example" holds in the to
 - **Framing:** close-up on the phone screen in Liv's left hand, with the wet bag still visible at the frame edge.
 - **Camera:** locked off; the screen stays level so it reads on a small phone with the sound off.
 - **Action:** the screen is a cut-paper list. Top row: “Ice · Ben”. Below it, the little cup icon with two uneven blue
-  stripes (the lower stroke slipping uphill) and “I’ll bring cups”. At 4.20 seconds her thumb taps the cup and the row
-  becomes “Cups · Liv” with a small press of the paper. Behind the phone the bag starts to slide back down.
+  stripes (the lower stroke slipping uphill) and “I’ll bring cups”. At 3.80 seconds she lets the bag slide back.
+  At 4.20 seconds her thumb taps the cup and the row becomes “Cups · Liv” with a small press of the paper.
 - **Where to look:** “Ice · Ben” first (the reason to stop), then the striped cup (the thread of the film), then the
   thumb and the new row “Cups · Liv” (the decision).
 - **Portrait:** stack the phone over the open freezer: the phone fills the upper half with the list large and level,
@@ -69,14 +66,14 @@ reads on a small phone with the sound off. "A fictional example" holds in the to
 - **Camera:** a short pan that follows the hand from the freezer to a stack of plain paper cups on the shelf, moving
   in the same direction as the hand.
 - **Action:** the bag settles back in the freezer. The freezer lid swings down and lands at 6.20 seconds. Her free hand
-  reaches for the stack of cups and her fingers close on it at 6.60 seconds. The cups are plain white, without
-  lettering.
+  reaches for the plain white cups. At 6.60 seconds her fingertips just touch the stack. Leave it on the shelf
+  for Scene 10, Shot 1. Keep “Cups · Liv” visible until the push in both compositions.
 - **Where to look:** the hand, because its change of direction is the benefit made physical.
-- **Portrait:** the freezer lid at the bottom of the picture, the hand travelling up and across to the cups in the
-  upper half.
+- **Portrait:** the freezer lid low in the picture, the phone above it and the hand reaching across to the cups
+  just below the phone, clear of the caption band.
 - **Landscape:** the hand travels from the freezer on the right towards the cups while the list stays still in the
   left third, so the viewer reads the list and the reach together.
-- **Transition:** cut back to the phone screen as her hand closes.
+- **Transition:** cut back to the phone on that first touch.
 
 ### Shot 4 · 6.80–8.00 seconds · Into the stripes
 
@@ -113,9 +110,9 @@ each sentence sits on one line.
 - **0.00 seconds:** the low hum of the freezer and a crackle of frost as the bag lifts.
 - **1.60 seconds:** a soft rustle as the phone comes up.
 - **4.20 seconds:** a small paper tap as her thumb claims the cups.
-- **4.60 seconds:** the bag slides back down against the other bags, a wet crunch.
+- **4.60 seconds:** the sliding bag brushes the other bags with a wet crunch.
 - **6.20 seconds:** the freezer lid clunks shut.
-- **6.60 seconds:** the faint papery knock of the cup stack lifting off the shelf.
+- **6.60 seconds:** fingertips brush the paper. Save the knock of the stack lifting for 98.40 seconds.
 - **6.80–8.00 seconds:** the shop noise falls away as the push goes in, leaving a thin tone that the pen squeak of
   Scene 02 takes over.
 
