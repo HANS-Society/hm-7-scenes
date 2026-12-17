@@ -2,7 +2,7 @@
 
 Running time: 8.00–21.00 seconds of a 116-second film. Look: cut paper, a navy pencil line and warm daylight. Mateo
 wears a rolled green sleeve in every scene he is in, so the viewer can follow him from the sketch to the pour. The
-interfaces and logos are illustrations; the quoted words below are the complete visible copy for this scene.
+interfaces are illustrations. The H is the official artwork. The quoted words below are the complete visible copy.
 
 ## What happens
 
@@ -101,10 +101,11 @@ run from the start of the film and come from a natural read.
 - **17.10–18.30 seconds** — “A single cup.”
 - **18.30–21.00 seconds** — No narration.
 
-Caption breaks: the first sentence is a two-line block, broken after “At Mateo’s last picnic,” in portrait and after
-“three bags of ice” in landscape. “Know what was missing?” and “A single cup.” are separate one-line blocks so the
-answer gets its own beat. The narrator leaves a short pause before “A single cup.” and lands it lightly, with a smile,
-as the second stripe goes down.
+In portrait, show “At Mateo’s last picnic,” from 9.00 to 10.80 seconds. From 10.80 to 14.40 seconds show
+“there were three bags of ice” over “and a jug of lemonade.” This keeps the long clause off a single narrow line.
+In landscape, keep the whole sentence up from 9.00 to 14.40 seconds, breaking after “three bags of ice”.
+Use the same continuous read for both. Give “Know what was missing?” and “A single cup.” one line each in turn.
+Let the answer land lightly, with a smile, as the second stripe goes down.
 
 ### Sound
 
@@ -114,8 +115,8 @@ as the second stripe goes down.
 - **15.00–18.20 seconds:** the scratch of the blue pen on napkin paper, one stroke for the cup and two for the
   stripes.
 - **18.40 seconds:** a soft, airy shimmer as the pearl cursor arrives, the agent's sound wherever it appears.
-- **18.80 seconds:** a low, warm swell under the lockup, with no impact hit; keep it gentle so the voice of the next
-  scene enters cleanly.
+- **18.80–21.20 seconds:** a low, warm swell under the lockup. Let its tail meet the napkin slide in Scene 03,
+  clear of the voice at 21.50 seconds.
 
 ### Music
 

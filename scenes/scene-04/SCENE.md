@@ -32,7 +32,8 @@ proves: two ticks become one name.
 
 - **Framing:** a close view of the posted card from Scene 03: the first phone sketch with its list, “Ice” and “Cups”,
   two empty boxes and the striped cup.
-- **Camera:** locked off.
+- **Camera:** start on the pencil tip from Scene 03 and widen to make room for a second phone. Keep the first
+  outline in view as it comes to rest above in portrait or on the left in landscape.
 - **Action:** Rosa's coral-sleeved hand draws a second phone beside the first in quick navy pencil strokes from 31.20 to
   32.80 seconds. The same list appears on it: “Ice”, “Cups”, two empty boxes and the striped cup.
 - **Where to look:** the new phone appearing, because a second phone means a second shopper.
@@ -117,7 +118,8 @@ silence from 35.60 to 37.70 seconds so the eye goes to the two ticks.
 
 ### On-screen words
 
-- “Ice” and “Cups” on both phones, from 31.20 seconds.
+- “Ice” and “Cups” remain on the first phone across the cut and appear on the second as Rosa finishes it at
+  32.80 seconds. The close-up in Shot 2 isolates the two ice rows.
 - “Show who tapped first.” on Rosa's comment card, from 37.80 to 40.40 seconds.
 - “Ice · Ben” on both phones, from 40.80 to 43.00 seconds.
 - The comment card shows no name or avatar lettering; Rosa is identified by the narration and her coral sleeve.
