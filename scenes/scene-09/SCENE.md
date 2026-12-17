@@ -2,8 +2,8 @@
 
 Running time: 88.00–97.00 seconds of a 116-second film. Look: cut paper, a navy pencil line and warm daylight. The
 builder keeps her lilac sleeve and the tester his rust-brown sleeve from Scene 06; here we see their faces for the
-first time, in cut-paper profile. The interfaces are illustrations; the only on-screen words are the caption and
-the app name on the two phones.
+first time, in cut-paper profile. The interfaces are illustrations; the caption is the only on-screen text in this
+scene.
 
 ## What happens
 
@@ -33,8 +33,8 @@ numbers. The wording is careful and must stay readable on mute, so the picture i
 - **Camera:** a smooth pull back. As it widens, the navy field narrows into a navy strip that divides the frame, with
   the cup resting on it. The two desks appear on either side of the strip.
 - **Action:** the builder, lilac sleeve, and the tester, rust-brown sleeve, each have the finished app open on a phone
-  at their desk, with the striped cup icon and “I’ll Bring” visible on each phone as small, legible icons only. Both
-  sit back a little from their work.
+  at their desk: the striped cup icon at the top of each screen and the list below it as unlettered rows. Both sit
+  back a little from their work.
 - **Where to look:** the two people coming into view, because the scene is about them, not the app.
 - **Portrait:** stack the two screens: the builder's desk in the upper half, the tester's in the lower half, and the
   navy strip with the cup across the middle. Hold the first half of the caption, “If the app earns net revenue,”, in
@@ -109,8 +109,8 @@ shorten or paraphrase it.
 ### On-screen words
 
 - The caption, as above.
-- On the two phones, the striped cup icon and the app name “I’ll Bring”, kept small, as part of the picture, not as
-  text to read.
+- On the two phones, only the striped cup icon and unlettered list rows. The storyline gives no visible copy for
+  this scene beyond the caption, so the phones carry no words.
 - Nothing on screen shows an amount, a percentage or a currency.
 
 ### For the author

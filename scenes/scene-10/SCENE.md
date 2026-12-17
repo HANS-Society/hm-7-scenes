@@ -42,8 +42,10 @@ Mateo's empty table, then hands the viewer the invitation.
 - **Action:** from 97.20 seconds her fingers close on the stack, the same grip as in Scene 01, and she lifts it off the
   shelf at 98.40 seconds.
 - **Where to look:** the stack of cups in her hand, because it is the result of the choice she made at the freezer.
-- **Portrait:** the phone in the upper third, the hand and stack in the middle, moving down through the frame.
-- **Landscape:** the phone at the left edge, the hand and stack moving from centre to right.
+- **Portrait:** the phone in the upper half, its cup where Scene 09 left it, and the hand and stack below it,
+  moving down through the frame.
+- **Landscape:** the phone in the left third, its cup where Scene 09 left it, and the hand and stack moving from
+  centre to right.
 - **Transition:** cut on the lift into the landing on the picnic table.
 
 ### Shot 2 · 99.00–103.20 seconds · The pour
@@ -178,3 +180,6 @@ the closing voice is read.
   Unbounded Bold.
 - The mark is the HANS mark for dark backgrounds, from https://app.joinhans.io/assets/brand/hans/hans-mark-white.svg,
   used as a reference and not embedded.
+- The ten scenes hold about 72 seconds of speech inside the 116-second film, planned from a natural read at about
+  four syllables a second. Before locking picture, listen to one unhurried full read against both compositions. If a
+  line runs long, trim words rather than stretching or squeezing phrases, and keep the eight-second end frame intact.
